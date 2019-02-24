@@ -1,0 +1,3 @@
+This repository begins my attempt to modernize the vast amount of code I generated for the 2015 SAS spectral analysis paper. That analysis still used manual extraction of 1D spectra from FITS files using RSPEC. All the code was procedural, not object-oriented.  Code was copied from module to module, rather than being reused. Moreover, the work predated the file location standards I've settled on for imaging and spectroscopy.
+
+However, given what I've learned regarding OO programing, code reuse along with the base libraries I built, it may be possible to accomplish this very large refactoring job within six months (starting from 2/23/19). Then, maybe I can improve the analysis with better Galilean moon subtraction, etc.
